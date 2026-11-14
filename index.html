@@ -2,6 +2,17 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <!-- Google Analytics: iARCS research-site traffic -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NR90PSRFMJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-NR90PSRFMJ', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>iARCS: Iterative Agentic RL for Controllable 3D Scene Generation (DDPO + LLM Rewards)</title>
   <meta name="description" content="iARCS: controllable 3D indoor scene generation and synthesis for embodied AI. A pretrained 3D scene diffusion model (MiDiffusion, 3D-FRONT) is fine-tuned with reinforcement learning (DDPO) on Eureka-style LLM-written reward programs, so rooms stay realistic and meet language constraints like walkability, reachability and clearance.">
