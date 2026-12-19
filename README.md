@@ -1,6 +1,6 @@
 # iARCS project page
 
-Project page for **iARCS: Iterative Agentic RL for Controllable 3D Scene Generation** ([arXiv:2608.06161](https://arxiv.org/abs/2608.06161)).
+Project page for **iARCS: Iterative Agentic RL for Controllable 3D Scene Generation** ([arXiv:2608.06161](https://arxiv.org/abs/2608.06161)), presented at the [CVPR 2026 Workshop on Synthetic Data for Computer Vision (SynData4CV)](https://syndata4cv.github.io/).
 
 Live at **https://saugat2002.github.io/iarcs/**
 

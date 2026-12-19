@@ -4,6 +4,8 @@
 
 Authors: Saugat Adhikari*, Ashok Prasad Neupane* (Pulchowk Campus, IOE, Tribhuvan University), Pramish Paudel* (INSAIT, Sofia University), Ajad Chhatkuli and Danda Pani Paudel (NAAMII; INSAIT, Sofia University). *Equal contribution.
 
+Venue: presented at the CVPR 2026 Workshop on Synthetic Data for Computer Vision (SynData4CV), Denver, June 4, 2026 (https://syndata4cv.github.io/).
+
 ## Links
 
 - [Project page](https://saugat2002.github.io/iarcs/): overview, figures and result tables
@@ -41,12 +43,13 @@ Authors: Saugat Adhikari*, Ashok Prasad Neupane* (Pulchowk Campus, IOE, Tribhuva
 ## Citation
 
 ```bibtex
-@article{adhikari2026iarcs,
-  title   = {iARCS: Iterative Agentic RL for Controllable 3D Scene Generation},
-  author  = {Adhikari, Saugat and Neupane, Ashok Prasad and Paudel, Pramish
-             and Chhatkuli, Ajad and Paudel, Danda Pani},
-  journal = {arXiv preprint arXiv:2608.06161},
-  year    = {2026}
+@inproceedings{adhikari2026iarcs,
+  title     = {iARCS: Iterative Agentic RL for Controllable 3D Scene Generation},
+  author    = {Adhikari, Saugat and Neupane, Ashok Prasad and Paudel, Pramish
+               and Chhatkuli, Ajad and Paudel, Danda Pani},
+  booktitle = {CVPR Workshop on Synthetic Data for Computer Vision (SynData4CV)},
+  year      = {2026},
+  note      = {arXiv:2608.06161}
 }
 ```
 

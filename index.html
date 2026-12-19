@@ -36,7 +36,7 @@
   <meta name="citation_arxiv_id" content="2608.06161"/>
   <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2608.06161"/>
   <meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2608.06161"/>
-  <meta name="citation_technical_report_institution" content="arXiv"/>
+  <meta name="citation_conference_title" content="CVPR 2026 Workshop on Synthetic Data for Computer Vision (SynData4CV)"/>
   <meta name="citation_keywords" content="3D scene generation; reinforcement learning; LLM reward synthesis; diffusion models; 3D-FRONT"/>
 
   <meta property="og:type" content="article"/>
@@ -60,6 +60,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <link rel="stylesheet" href="./static/css/index.css?v=8">
+  <style>.hero .venue{margin:.2em 0 .9em;font-size:1.1rem;font-weight:600;color:#444}.hero .venue a{color:inherit;border-bottom:1px solid #bbb;text-decoration:none}</style>
   <link rel="icon" href="./static/images/favicon.svg">
   <link rel="alternate" type="text/plain" title="LLM-readable summary" href="./llms.txt">
 
@@ -101,6 +102,13 @@
   }
  ],
  "datePublished": "2026-08-07",
+ "isPartOf": {
+  "@type": "Event",
+  "name": "CVPR 2026 Workshop on Synthetic Data for Computer Vision (SynData4CV)",
+  "url": "https://syndata4cv.github.io/",
+  "startDate": "2026-06-04",
+  "location": "Denver, CO, United States"
+ },
  "abstract": "iARCS is an iterative agentic reinforcement learning framework that adapts a pretrained 3D scene generator to natural-language task requirements. Universal-reward RL first improves physical plausibility; task-specific fine-tuning then uses LLM-generated reward programs that are iteratively refined from training feedback.",
  "keywords": "3D scene generation, reinforcement learning for 3D scene generation, DDPO for 3D, Eureka-style LLM reward design, controllable 3D scene generation, indoor scene synthesis, agentic reinforcement learning, LLM reward synthesis, diffusion models, DDPO, synthetic data, 3D-FRONT",
  "identifier": "arXiv:2608.06161",
@@ -249,6 +257,7 @@
 <!-- ===================== TITLE / AUTHORS / LINKS ===================== -->
 <header class="hero">
   <h1 class="title">iARCS: Iterative Agentic RL for <br>Controllable 3D Scene Generation</h1>
+  <p class="venue"><a href="https://syndata4cv.github.io/" target="_blank" rel="noopener">CVPR 2026 Workshop on Synthetic Data for Computer Vision</a> &middot; Denver, June 2026</p>
 
   <p class="authors">
     <a href="https://scholar.google.com/citations?hl=en&amp;user=vFnff60AAAAJ" target="_blank" rel="noopener">Saugat Adhikari</a><sup>1*</sup>
@@ -273,6 +282,8 @@
       <i class="fab fa-github" aria-hidden="true"></i> Code</a>
     <a class="pill dark" href="https://huggingface.co/datasets/Saugat20021/iARCS" target="_blank" rel="noopener">
       <i class="fas fa-database" aria-hidden="true"></i> Data</a>
+    <a class="pill dark" href="./static/images/iarcs_poster.jpg" target="_blank" rel="noopener">
+      <i class="fas fa-image" aria-hidden="true"></i> Poster</a>
     <a class="pill dark" href="#bibtex">
       <i class="fas fa-quote-right" aria-hidden="true"></i> BibTeX</a>
   </div>
@@ -292,6 +303,7 @@
       <li><b>Task success vs base MiDiffusion:</b> 73.83% vs 4.53% (robot grasping reach), 66.02% vs 5.22% (TV visible from bed), 33.39% vs 0.87% (study zone).</li>
       <li><b>Scene quality:</b> best among ATISS, MiDiffusion, InstructScene and PhyScene on every averaged metric (e.g. CLIP-FID 2.45, reachability 80.39%).</li>
       <li><b>Data augmentation:</b> adding 4,000 iARCS scenes to 3D-FRONT cuts MiDiffusion object collisions 52.67% &rarr; 41.49%.</li>
+      <li><b>Venue:</b> presented at the <a href="https://syndata4cv.github.io/">CVPR 2026 Workshop on Synthetic Data for Computer Vision</a> (SynData4CV), Denver.</li>
       <li><b>Paper:</b> <a href="https://arxiv.org/abs/2608.06161">arXiv:2608.06161</a> &middot; <b>Code:</b> <a href="https://github.com/thenaivekid/iARCS">github.com/thenaivekid/iARCS</a> &middot; <b>Data:</b> <a href="https://huggingface.co/datasets/Saugat20021/iARCS">12k scenes on Hugging Face</a></li>
     </ul>
   </div>
@@ -673,12 +685,13 @@
     <h2>BibTeX</h2>
     <button type="button" class="copy-btn" id="copy-bib"><i class="far fa-copy" aria-hidden="true"></i> <span>Copy</span></button>
   </div>
-<pre><code id="bib-text">@article{adhikari2026iarcs,
-  title   = {iARCS: Iterative Agentic RL for Controllable 3D Scene Generation},
-  author  = {Adhikari, Saugat and Neupane, Ashok Prasad and Paudel, Pramish
-             and Chhatkuli, Ajad and Paudel, Danda Pani},
-  journal = {arXiv preprint arXiv:2608.06161},
-  year    = {2026}
+<pre><code id="bib-text">@inproceedings{adhikari2026iarcs,
+  title     = {iARCS: Iterative Agentic RL for Controllable 3D Scene Generation},
+  author    = {Adhikari, Saugat and Neupane, Ashok Prasad and Paudel, Pramish
+               and Chhatkuli, Ajad and Paudel, Danda Pani},
+  booktitle = {CVPR Workshop on Synthetic Data for Computer Vision (SynData4CV)},
+  year      = {2026},
+  note      = {arXiv:2608.06161}
 }</code></pre>
 </section>
 
